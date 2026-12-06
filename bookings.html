@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookings | Sahulat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">S</span>
+        <div>
+          Sahulat
+          <span class="tagline">one app for everyday services</span>
+        </div>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="providers.html">Providers</a></li>
+          <li><a href="bookings.html" class="active">Bookings</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <h1>Book a Service &amp; Track Status</h1>
+        <p>Fill out your details below or check the status of your recent bookings.</p>
+      </div>
+
+      <div class="grid-2">
+        <!-- Left Column: Booking Form -->
+        <section class="form-card" aria-labelledby="booking-form-heading">
+          <h2 id="booking-form-heading" style="margin-bottom: 20px;">New Service Booking</h2>
+          
+          <form action="#booking-submitted" method="get">
+            <div class="form-group">
+              <label for="full-name">Full Name *</label>
+              <input type="text" id="full-name" name="name" class="form-control" placeholder="e.g. Syeda Ayesha" required minlength="3">
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number (Pakistan) *</label>
+              <input type="tel" id="phone" name="phone" class="form-control" placeholder="03XX-XXXXXXX" pattern="[0-9]{4}-?[0-9]{7}" required>
+              <span class="validation-hint">Format: 03001234567 or 0300-1234567</span>
+            </div>
+
+            <div class="form-group">
+              <label for="service-select">Select Service / Provider *</label>
+              <select id="service-select" name="service" class="form-control" required>
+                <option value="">-- Choose a Service --</option>
+                <option value="electrician">Home Services - Electrician (Ahmed Khan)</option>
+                <option value="plumber">Home Services - Plumber (Bilal Ahmed)</option>
+                <option value="ac">Home Services - AC Technician (Usman Tariq)</option>
+                <option value="nurse">Health - Home Nursing (Sana Raza)</option>
+                <option value="tutor">Education - Science Tutor (Zainab Fatima)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="area">Area / Neighbourhood *</label>
+              <input type="text" id="area" name="area" class="form-control" placeholder="e.g. Gulistan-e-Johar Block 7, Karachi" required>
+            </div>
+
+            <div class="grid-2" style="gap: 16px;">
+              <div class="form-group">
+                <label for="date">Preferred Date *</label>
+                <input type="date" id="date" name="date" class="form-control" required>
+              </div>
+
+              <div class="form-group">
+                <label for="time-slot">Time Slot *</label>
+                <select id="time-slot" name="timeslot" class="form-control" required>
+                  <option value="">Select Slot</option>
+                  <option value="morning">Morning (09:00 AM – 12:00 PM)</option>
+                  <option value="afternoon">Afternoon (12:00 PM – 04:00 PM)</option>
+                  <option value="evening">Evening (04:00 PM – 08:00 PM)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="notes">Problem Description / Notes</label>
+              <textarea id="notes" name="notes" rows="3" class="form-control" placeholder="Briefly describe the issue or landmark near your house..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Booking</button>
+          </form>
+        </section>
+
+        <!-- Right Column: My Bookings -->
+        <section aria-labelledby="my-bookings-heading">
+          <div style="background-color: var(--mint-surface); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 32px;">
+            <h2 id="my-bookings-heading" style="margin-bottom: 20px;">My Bookings</h2>
+
+            <!-- Booking 1: Pending -->
+            <div class="booking-item">
+              <div class="booking-header">
+                <strong>Electrician &bull; Ahmed Khan</strong>
+                <span class="status-chip status-pending">Pending</span>
+              </div>
+              <p style="font-size: 0.88rem; color: var(--muted-text); margin-bottom: 4px;">
+                Gulistan-e-Johar Block 7 &bull; Today, 04:00 PM – 08:00 PM
+              </p>
+              <span style="font-size: 0.85rem; font-weight: 600; color: var(--sahulat-green);">Est. PKR 1,200</span>
+            </div>
+
+            <!-- Booking 2: Confirmed -->
+            <div class="booking-item">
+              <div class="booking-header">
+                <strong>Home Nursing &bull; Sana Raza</strong>
+                <span class="status-chip status-confirmed">Confirmed</span>
+              </div>
+              <p style="font-size: 0.88rem; color: var(--muted-text); margin-bottom: 4px;">
+                Gulshan-e-Iqbal &bull; Tomorrow, 09:00 AM – 12:00 PM
+              </p>
+              <span style="font-size: 0.85rem; font-weight: 600; color: var(--sahulat-green);">PKR 2,500</span>
+            </div>
+
+            <!-- Booking 3: Completed -->
+            <div class="booking-item">
+              <div class="booking-header">
+                <strong>Plumber &bull; Bilal Ahmed</strong>
+                <span class="status-chip status-completed">Completed</span>
+              </div>
+              <p style="font-size: 0.88rem; color: var(--muted-text); margin-bottom: 4px;">
+                Safoora Chowrangi &bull; 02 Dec 2026
+              </p>
+              <span style="font-size: 0.85rem; font-weight: 600; color: var(--sahulat-green);">Paid PKR 1,500</span>
+            </div>
+
+            <!-- Booking 4: Cancelled -->
+            <div class="booking-item">
+              <div class="booking-header">
+                <strong>AC Servicing &bull; Usman Tariq</strong>
+                <span class="status-chip status-cancelled">Cancelled</span>
+              </div>
+              <p style="font-size: 0.88rem; color: var(--muted-text); margin-bottom: 4px;">
+                PECHS Block 6 &bull; 28 Nov 2026
+              </p>
+              <span style="font-size: 0.85rem; color: var(--muted-text);">Cancelled by user</span>
+            </div>
+
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="font-size: 1.25rem;">Sahulat</strong>
+          <p style="font-size: 0.9rem; color: #CBD5E1; margin-top: 4px;">Making everyday life simpler for Pakistani households.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="providers.html">Providers</a>
+          <a href="bookings.html">Bookings</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Sahulat Web UI &bull; Saylani FemHack 2026
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

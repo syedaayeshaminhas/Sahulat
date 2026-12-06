@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Providers | Sahulat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">S</span>
+        <div>
+          Sahulat
+          <span class="tagline">one app for everyday services</span>
+        </div>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="providers.html" class="active">Providers</a></li>
+          <li><a href="bookings.html">Bookings</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <h1>Verified Service Providers</h1>
+        <p>Compare ratings, areas served, experience, and rates before booking.</p>
+      </div>
+
+      <!-- Filter Bar UI -->
+      <div class="filter-bar">
+        <div class="filter-pills">
+          <a href="#all" class="pill active">All Categories</a>
+          <a href="#home" class="pill">Home Services</a>
+          <a href="#health" class="pill">Health</a>
+          <a href="#education" class="pill">Education</a>
+        </div>
+        <div style="font-size: 0.9rem; font-weight: 600; color: var(--sahulat-blue);">
+          Showing 6 Verified Providers in Karachi
+        </div>
+      </div>
+
+      <!-- Providers Grid -->
+      <div class="grid-3">
+        <!-- Provider 1 -->
+        <article class="card">
+          <div>
+            <div class="provider-top">
+              <div style="display: flex; gap: 12px; align-items: center;">
+                <div class="avatar">AK</div>
+                <div>
+                  <h3>Ahmed Khan</h3>
+                  <span style="font-size: 0.85rem; color: var(--sahulat-blue); font-weight: 600;">Master Electrician</span>
+                </div>
+              </div>
+              <span class="badge-verified">&#10003; Verified</span>
+            </div>
+            <div class="provider-meta">
+              <span><strong>Rating:</strong> <span class="rating">&#9733; 4.9</span> (128 jobs)</span>
+              <span><strong>Experience:</strong> 8 Years</span>
+              <span><strong>Areas Served:</strong> Gulshan-e-Iqbal, Gulistan-e-Johar, PECHS</span>
+            </div>
+          </div>
+          <div>
+            <div class="price-tag">PKR 800 – 2,500 / visit</div>
+            <a href="bookings.html" class="btn btn-primary" style="width: 100%;">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Provider 2 -->
+        <article class="card">
+          <div>
+            <div class="provider-top">
+              <div style="display: flex; gap: 12px; align-items: center;">
+                <div class="avatar" style="background-color: var(--sahulat-green);">SR</div>
+                <div>
+                  <h3>Sana Raza</h3>
+                  <span style="font-size: 0.85rem; color: var(--sahulat-blue); font-weight: 600;">Home Nurse &amp; Care</span>
+                </div>
+              </div>
+              <span class="badge-verified">&#10003; Verified</span>
+            </div>
+            <div class="provider-meta">
+              <span><strong>Rating:</strong> <span class="rating">&#9733; 5.0</span> (94 jobs)</span>
+              <span><strong>Experience:</strong> 6 Years (RN Certified)</span>
+              <span><strong>Areas Served:</strong> DHA, Clifton, Bahadurabad</span>
+            </div>
+          </div>
+          <div>
+            <div class="price-tag">PKR 2,000 – 4,500 / session</div>
+            <a href="bookings.html" class="btn btn-primary" style="width: 100%;">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Provider 3 -->
+        <article class="card">
+          <div>
+            <div class="provider-top">
+              <div style="display: flex; gap: 12px; align-items: center;">
+                <div class="avatar">BA</div>
+                <div>
+                  <h3>Bilal Ahmed</h3>
+                  <span style="font-size: 0.85rem; color: var(--sahulat-blue); font-weight: 600;">Plumber &amp; Geyser Specialist</span>
+                </div>
+              </div>
+              <span class="badge-verified">&#10003; Verified</span>
+            </div>
+            <div class="provider-meta">
+              <span><strong>Rating:</strong> <span class="rating">&#9733; 4.8</span> (210 jobs)</span>
+              <span><strong>Experience:</strong> 10 Years</span>
+              <span><strong>Areas Served:</strong> North Nazimabad, FB Area, Gulshan</span>
+            </div>
+          </div>
+          <div>
+            <div class="price-tag">PKR 900 – 3,000 / visit</div>
+            <a href="bookings.html" class="btn btn-primary" style="width: 100%;">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Provider 4 -->
+        <article class="card">
+          <div>
+            <div class="provider-top">
+              <div style="display: flex; gap: 12px; align-items: center;">
+                <div class="avatar" style="background-color: var(--sahulat-green);">ZF</div>
+                <div>
+                  <h3>Zainab Fatima</h3>
+                  <span style="font-size: 0.85rem; color: var(--sahulat-blue); font-weight: 600;">Biology &amp; Chemistry Tutor</span>
+                </div>
+              </div>
+              <span class="badge-verified">&#10003; Verified</span>
+            </div>
+            <div class="provider-meta">
+              <span><strong>Rating:</strong> <span class="rating">&#9733; 4.9</span> (65 students)</span>
+              <span><strong>Experience:</strong> 5 Years (BS Biotech)</span>
+              <span><strong>Areas Served:</strong> Gulistan-e-Johar, Safoora, Online</span>
+            </div>
+          </div>
+          <div>
+            <div class="price-tag">PKR 8,000 – 12,000 / month</div>
+            <a href="bookings.html" class="btn btn-primary" style="width: 100%;">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Provider 5 -->
+        <article class="card">
+          <div>
+            <div class="provider-top">
+              <div style="display: flex; gap: 12px; align-items: center;">
+                <div class="avatar">UT</div>
+                <div>
+                  <h3>Usman Tariq</h3>
+                  <span style="font-size: 0.85rem; color: var(--sahulat-blue); font-weight: 600;">AC &amp; Appliance Technician</span>
+                </div>
+              </div>
+              <span class="badge-verified">&#10003; Verified</span>
+            </div>
+            <div class="provider-meta">
+              <span><strong>Rating:</strong> <span class="rating">&#9733; 4.7</span> (154 jobs)</span>
+              <span><strong>Experience:</strong> 7 Years</span>
+              <span><strong>Areas Served:</strong> Tariq Road, PECHS, Gulshan-e-Iqbal</span>
+            </div>
+          </div>
+          <div>
+            <div class="price-tag">PKR 1,500 – 4,000 / service</div>
+            <a href="bookings.html" class="btn btn-primary" style="width: 100%;">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Provider 6 -->
+        <article class="card">
+          <div>
+            <div class="provider-top">
+              <div style="display: flex; gap: 12px; align-items: center;">
+                <div class="avatar" style="background-color: var(--sahulat-green);">MH</div>
+                <div>
+                  <h3>Dr. Mariam Hasan</h3>
+                  <span style="font-size: 0.85rem; color: var(--sahulat-blue); font-weight: 600;">Physiotherapist</span>
+                </div>
+              </div>
+              <span class="badge-verified">&#10003; Verified</span>
+            </div>
+            <div class="provider-meta">
+              <span><strong>Rating:</strong> <span class="rating">&#9733; 4.9</span> (82 sessions)</span>
+              <span><strong>Experience:</strong> 6 Years (DPT)</span>
+              <span><strong>Areas Served:</strong> Clifton, Defence, Karsaz</span>
+            </div>
+          </div>
+          <div>
+            <div class="price-tag">PKR 2,500 – 3,500 / session</div>
+            <a href="bookings.html" class="btn btn-primary" style="width: 100%;">Book Now</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="font-size: 1.25rem;">Sahulat</strong>
+          <p style="font-size: 0.9rem; color: #CBD5E1; margin-top: 4px;">Making everyday life simpler for Pakistani households.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="providers.html">Providers</a>
+          <a href="bookings.html">Bookings</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Sahulat Web UI &bull; Saylani FemHack 2026
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
